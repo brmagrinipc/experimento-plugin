@@ -10,6 +10,8 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
+require_once __DIR__ . '/includes/blocks/class-experimento-blocks.php';
+
 add_action('init', function () {
     register_post_type('nota_experimento', [
         'labels' => [
@@ -24,6 +26,8 @@ add_action('init', function () {
         'rewrite' => ['slug' => 'notas'],
     ]);
 });
+
+Experimento_Blocks::init();
 
 add_shortcode('experimento_status', function () {
     return '<div class="experimento-plugin-box"><strong>Experimento Core</strong><br>Plugin customizado ativo com CPT e shortcode funcionando.</div>';

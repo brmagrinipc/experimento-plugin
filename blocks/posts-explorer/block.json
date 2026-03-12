@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "experimento/posts-explorer",
+  "version": "0.1.0",
+  "title": "Experimento Posts Explorer",
+  "category": "widgets",
+  "icon": "screenoptions",
+  "description": "Grid de posts com filtros dinâmicos via REST API, pensado para home e landing pages.",
+  "keywords": ["posts", "wordpress", "rest api", "grid", "filtros"],
+  "textdomain": "experimento-plugin",
+  "editorScript": "experimento-posts-explorer-editor",
+  "script": "experimento-posts-explorer-view",
+  "style": "experimento-posts-explorer-style",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Explorar posts"
+    },
+    "description": {
+      "type": "string",
+      "default": "Filtre posts por busca, categoria e tag em uma listagem dinâmica alimentada pela REST API do WordPress."
+    },
+    "postsPerPage": {
+      "type": "number",
+      "default": 12
+    },
+    "showSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "showCategoryFilter": {
+      "type": "boolean",
+      "default": true
+    },
+    "showTagFilter": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false
+  }
+}
