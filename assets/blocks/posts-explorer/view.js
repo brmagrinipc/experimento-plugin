@@ -4,9 +4,9 @@
   const apiBase = window.experimentoBlocksData.root;
 
   const decodeHtml = (value = '') => {
-    const txt = document.createElement('textarea');
-    txt.innerHTML = value;
-    return txt.value;
+    const wrapper = document.createElement('div');
+    wrapper.innerHTML = value;
+    return (wrapper.textContent || wrapper.innerText || '').trim();
   };
 
   function PostsExplorer({ mount }) {
